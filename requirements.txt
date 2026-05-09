@@ -1,0 +1,12 @@
+httpx>=0.27
+pdfplumber>=0.11
+beautifulsoup4>=4.12
+thefuzz>=0.22
+rapidfuzz>=3.9
+pandas>=2.2
+duckdb>=1.0
+loguru>=0.7
+tqdm>=4.66
+networkx>=3.3
+python-dotenv>=1.0
+pytest>=8.0
